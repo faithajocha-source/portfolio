@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="Christmasfood.css">
+    <title>
+        What is Faith eating on Christmas Day
+    </title>
+</head>
+<body>
+    <h1>What is Faith cooking for Christmas Day?</h1>
+    <p>Need help deciding what to cook this Christmas? Click the button!</p>
+    
+    <button onclick="suggestMeal()">Suggest a Cameroonian Meal</button>
+
+    <div id="mealSuggestion"></div>
+    <script>
+        const meals = [
+            { name: "Rice and Stew Chicken" }
+            ,
+            { name: "Fried Rice" },
+            { name: "Fufu and Eru"},
+            { name: "Ndole and Plantains" },
+            { name: "Achu"},
+            { name: "Meat pie and Fish pie" },
+            { name: "Fried fish and fried plantains" },
+            { name: "Vegetables and corn fufu"},
+            { name: "Koki and Plantains" },
+            { name: "Chinchin" },
+            { name: "Kwacocoa Bible" },
+            { name: "Poulet DJ" },
+            { name: "Chinchin" },
+            { name: "Ekwang" },
+            { name: "Spaghetti" },
+            { name: "Pourish Plantains" },
+            { name: "Beans and potatoes" },
+            { name: "Pourish Banana" },
+            { name: "Okra soup and ogbono soup" },
+            { name: "Pork and plantains" },
+            { name: "Peper soup and yam" }
+
+        ];
+
+        function suggestMeal() {
+            const randomIndex = Math.floor(Math.random() * meals.length);
+            const meal = meals[randomIndex];
+            const suggestionDiv = document.getElementById('mealSuggestion');
+            suggestionDiv.innerHTML = `</span> ${meal.name}!`;
+        }
+    </script>
+    
+</body>
+</html>
